@@ -1,0 +1,221 @@
+$Primitives-Accent-yellow-900: rgba(86, 70, 22, 1);
+$Tokens-border-light:rgba(245, 245, 245, 1);
+$Primitives-Accent-yellow-950: rgba(41, 33, 8, 1);
+$Tokens-Sub-heading: #737373;
+
+
+
+.banner{
+    background: var(--Primitives-Accent-yellow-100, rgba(254, 250, 236, 1));
+    background-size: cover;
+    background-position: center;
+    height: 369px;
+    display: flex;
+    align-items: center;
+    position: relative;
+
+    .frame {
+        height: 235.38px;
+        width: 100%;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .banner-img{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        height: 229px;
+    }
+
+    h1{
+        position: absolute;
+        left: 40px;
+        top: 22px;
+        font-size: 30px;
+        font-weight: 700;
+        line-height: 100%;
+    }
+
+    p{
+        position: absolute;
+        bottom: 22px;
+        left: 40px;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 24px;
+        color: $Primitives-Accent-yellow-900;
+    }
+}
+
+
+.how-it-works{
+    border-bottom: 1px solid $Tokens-border-light;
+
+    .how-it-works-left{
+        width: 36.5%;
+        border-right: 1px solid $Tokens-border-light;
+        position: relative;
+        padding: 40px;
+
+        .texts{
+            height: 190px;
+            h2{
+            font-size: 24px;
+            margin-bottom: 5px;
+            font-weight: 700;
+            letter-spacing: 0%;
+            line-height: 100%;
+            color: $Primitives-Accent-yellow-950;
+        }
+
+            p{
+                font-size: 14px;
+                color: $Tokens-Sub-heading;
+                font-weight: 500;
+            }
+        }
+
+        &::after{
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 1px;
+            height: 100%;
+            background: $Tokens-border-light;
+        }
+
+
+        .CTA{
+            text-align: center;
+            p{
+                font-size: 12px;
+                font-weight: 600;
+                line-height: 145%;
+                letter-spacing: 1px;
+                text-transform: uppercase;
+                color: #737373;
+                margin-bottom: 10px;
+            }
+
+            button{
+                background: linear-gradient(180deg, #A781E5 0%, #6D2DD3 100%);
+                color: white;
+                width: 448px;
+                height: 40px;
+                border-radius: 12px;
+                font-size: 14px;
+                cursor: pointer;
+
+            }
+        }
+        
+
+    }
+    .how-it-works-right{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 40px;   
+        
+        ul{
+
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+
+            li{
+                display: flex;
+                gap: 15px;
+                span{
+                    display: inline-block;
+                    width: 40px;
+                    height: 40px;
+                    background-color: #F9F6FF;
+                    border-radius: 10px;
+                }
+
+                div{
+
+                    h5{
+                        font-size: 16px;
+                        font-weight: 600;
+                        letter-spacing: 0px;
+                        margin: 2px;
+                    }
+
+                    p{
+                        font-size: 14px;
+                        font-weight: 500;
+                        letter-spacing: 0px;
+                        color: #737373;
+                    }
+                }
+            }
+        }
+    }
+
+}
+
+
+
+@media(max-width:1200px){
+    .how-it-works{        
+        .how-it-works-left{
+            .CTA{
+                button{
+                width: 271px;
+                }
+            }
+            
+        }
+    }
+}
+
+
+
+
+
+@media (max-width: 768px) {
+    // .banner{
+    //     height: 500px;
+
+    //     h1{
+    //         font-size: 40px;
+    //     }
+
+    //     p{
+    //         font-size: 18px;
+    //     }
+    // }
+
+    .how-it-works{        
+        .how-it-works-left{
+            width: 50%;            
+        }
+    }
+}
+
+
+@media (max-width:576px){
+     .how-it-works{       
+        border: 0; 
+        .how-it-works-left{
+            width: 100%; 
+            
+            .CTA {
+                text-align: center;
+                position: absolute;
+                bottom: -488px;
+            }
+
+            .texts{
+                height: 48px;
+            }
+        }
+    }
+}

@@ -1,0 +1,59 @@
+
+$Primitives-Primary-600: rgba(109, 45, 211, 1);
+$Tokens-Sub-heading: rgba(115, 115, 115, 1);
+$Tokens-border-light:rgba(245, 245, 245, 1);
+
+.Navbar{
+    border-bottom: 1px solid $Tokens-border-light;
+
+    ul{
+
+        li{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 140px;
+            position: relative;
+           
+            a{
+                padding:12px 24px;
+                color: $Tokens-Sub-heading;
+                font-weight: 500;
+                width: 100%;
+                display: flex;
+                justify-content: center;
+                font-size: 16px;
+                position: relative;
+
+                &:hover{
+                    color: $Primitives-Primary-600;
+                }
+
+                 &::before{
+                    content: '';
+                    position: absolute;
+                    top: 0;
+                    right: 0;
+                    width: 1px;
+                    height: 100%;
+                    background: $Tokens-border-light;
+                    
+                 }
+
+                 &:first-child::after{
+                    content: '';
+                    position: absolute;
+                    top: 0;
+                    left: 0 !important;
+                    width: 1px;
+                    height: 100%;
+                    background: $Tokens-border-light;
+
+                 }
+                 
+                 
+            }
+        }
+    }
+
+}
