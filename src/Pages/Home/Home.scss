@@ -181,17 +181,19 @@ $Tokens-Sub-heading: #737373;
 
 
 @media (max-width: 768px) {
-    // .banner{
-    //     height: 500px;
-
-    //     h1{
-    //         font-size: 40px;
-    //     }
-
-    //     p{
-    //         font-size: 18px;
-    //     }
-    // }
+    .banner{
+        h1{
+            font-size: 30px;
+            left: 22px;
+        }
+        p{
+            font-size: 16px;
+            left: 22px;
+        }
+        .banner-img{
+            height: 161px;
+        }
+    }
 
     .how-it-works{        
         .how-it-works-left{
@@ -206,16 +208,35 @@ $Tokens-Sub-heading: #737373;
         border: 0; 
         .how-it-works-left{
             width: 100%; 
+            padding: 40px 22px;
             
             .CTA {
                 text-align: center;
                 position: absolute;
-                bottom: -488px;
+                left: 0px;
+                width: 100%;
+                bottom: -390px;
+                height: 100px;
+                margin-bottom: -30px;
             }
 
             .texts{
                 height: 48px;
             }
         }
+
+        .how-it-works-right{
+            width: 100%;
+            padding: 40px 22px;
+            ul{
+                li{
+                    span{
+                        width: 32px;
+                        height: 32px;
+                    }
+                }
+            }
+        }
     }
+
 }
